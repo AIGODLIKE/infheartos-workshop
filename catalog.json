@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "categories": [
+    {"id": "rendering", "title": "Rendering"},
+    {"id": "modeling", "title": "Modeling"},
+    {"id": "export", "title": "Export"},
+    {"id": "scene", "title": "Scene"}
+  ],
+  "skills": [
+    {
+      "id": "turntable-showcase",
+      "version": "1.0.0",
+      "category": "rendering",
+      "featured": true,
+      "accent": "#7c5cff",
+      "author": "InfHeartOS",
+      "title": "Turntable showcase",
+      "summary": "Rig a looping 360° turntable with camera, lights and render settings for a product or character."
+    },
+    {
+      "id": "camera-composition",
+      "version": "1.0.0",
+      "category": "rendering",
+      "featured": true,
+      "accent": "#ff7a59",
+      "author": "InfHeartOS",
+      "title": "Camera composition",
+      "summary": "Frame shots with the right focal length, framing guides and depth of field."
+    },
+    {
+      "id": "game-asset-export",
+      "version": "1.0.0",
+      "category": "export",
+      "featured": true,
+      "accent": "#2fbf8f",
+      "author": "InfHeartOS",
+      "title": "Game asset export",
+      "summary": "Check scale, pivots, naming and materials, then export clean FBX or glTF files for game engines."
+    },
+    {
+      "id": "geometry-nodes-scatter",
+      "version": "1.0.0",
+      "category": "modeling",
+      "featured": false,
+      "accent": "#3ea6ff",
+      "author": "InfHeartOS",
+      "title": "Geometry Nodes scatter",
+      "summary": "Scatter rocks, plants or props over a surface with a Geometry Nodes setup you can keep tuning."
+    }
+  ],
+  "apps": [
+    {
+      "id": "tripo-studio",
+      "status": "coming_soon",
+      "accent": "#00c2a8",
+      "title": "Tripo Studio",
+      "summary": "Let the Agent generate, edit and rig 3D models with your Tripo Studio account."
+    }
+  ],
+  "tools": [
+    {
+      "id": "minipaint",
+      "accent": "#e8613c",
+      "title": "miniPaint",
+      "summary": "Edit images online with layers, filters, crop, drawing and text, then send the result to Blender as an image.",
+      "url": "https://viliusle.github.io/miniPaint/"
+    },
+    {
+      "id": "terrain",
+      "accent": "#3fa66b",
+      "title": "Terrain Studio",
+      "summary": "Build a stylized landscape with water, a base and baked colors, then send it to Blender as a model.",
+      "url": "https://github.com/ZyFou/ProceduralTerrains"
+    }
+  ]
+}
