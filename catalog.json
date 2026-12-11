@@ -51,10 +51,11 @@
   "apps": [
     {
       "id": "tripo-studio",
-      "status": "coming_soon",
+      "status": "installable",
       "accent": "#00c2a8",
       "title": "Tripo Studio",
-      "summary": "Let the Agent generate, edit and rig 3D models with your Tripo Studio account."
+      "summary": "Let the Agent generate, edit and rig 3D models with your Tripo Studio account.",
+      "manifest": "apps/tripo-studio/app.json"
     }
   ],
   "tools": [

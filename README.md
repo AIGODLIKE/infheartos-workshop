@@ -11,6 +11,7 @@ InfHeartOS 创意工坊的内容仓库。插件读取这里的 `catalog.json` �
 |---|---|
 | `catalog.json` | 工坊目录：分类、技能、应用、在线工具。插件只读这个文件来知道有什么 |
 | `skills/<id>/SKILL.md` | 技能正文，`<id>` 与 `catalog.json` 里的 `id` 一致 |
+| `apps/<id>/` | 应用：`app.json` 是插件读取的安装清单（连接地址、登录方式、要装的技能），`README.md` 是给用户的连接引导 |
 
 ## 规则
 

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "tripo-studio",
+  "version": "1.0.0",
+  "title": "Tripo Studio",
+  "publisher": "VAST (Tripo)",
+  "homepage": "https://studio.tripo3d.ai/",
+  "requirements": {
+    "account": "personal",
+    "billing": "studio_credits",
+    "note": "Team accounts are not supported by Tripo yet. Generation spends the user's own Tripo Studio credits."
+  },
+  "mcp": {
+    "name": "tripo",
+    "transport": "streamable_http",
+    "auth": "oauth_dcr",
+    "default_region": "global",
+    "regions": {
+      "global": {
+        "url": "https://msapi.tripo3d.ai/mcp",
+        "status": "available",
+        "account_page": "https://studio.tripo3d.ai/mcp"
+      },
+      "cn": {
+        "url": "https://msapi.tripo3d.com/mcp",
+        "status": "not_open",
+        "account_page": "https://studio.tripo3d.com/mcp",
+        "note": "Reachable from mainland China but answers mcp_disabled (checked 2026-12-11); its sign-in service is not reachable yet."
+      }
+    }
+  },
+  "skill": {
+    "id": "tripo-studio-mcp",
+    "version": "0.1.13",
+    "source": "https://github.com/Tripo-Developer/Tripo-Studio-MCP/tree/v0.1.13/skills/tripo-studio-mcp",
+    "redistribution": "Upstream declares no license, so the files are not copied here. The add-on downloads them from the first base URL that answers.",
+    "base_urls": [
+      "https://raw.githubusercontent.com/Tripo-Developer/Tripo-Studio-MCP/v0.1.13/skills/tripo-studio-mcp/",
+      "https://cdn.jsdelivr.net/gh/Tripo-Developer/Tripo-Studio-MCP@v0.1.13/skills/tripo-studio-mcp/"
+    ],
+    "files": [
+      "SKILL.md",
+      "references/account-and-safety.md",
+      "references/credit-rules.md",
+      "references/delivery.md",
+      "references/generation.md",
+      "references/model-processing.md",
+      "references/recovery.md"
+    ]
+  },
+  "connect": {
+    "steps": [
+      {"id": "install", "title": "Add Tripo Studio", "summary": "Adds the Tripo connection and the Tripo skill to the InfHeartOS Agent."},
+      {"id": "sign_in", "title": "Connect your Tripo account", "summary": "Opens your browser to sign in to Tripo and allow access. Use a personal account."},
+      {"id": "verify", "title": "Check the connection", "summary": "Lists a few of your Tripo models to confirm the Agent can reach your account. This spends no credits."},
+      {"id": "use", "title": "Ask the Agent", "summary": "Describe a model in the Agent chat. Generated models are imported into the current scene."}
+    ],
+    "verify_prompt": "Use the Tripo Studio MCP connection I just authorized. List up to two of my model assets and two of my recent model tasks. Use read-only tools only.",
+    "try_prompt": "Use Tripo Studio to generate a low-poly wooden treasure chest and import it into the current scene."
+  },
+  "external_agents": {
+    "claude_code": [
+      "claude mcp add --transport http --scope user tripo https://msapi.tripo3d.ai/mcp",
+      "claude mcp login tripo"
+    ],
+    "codex": [
+      "codex mcp add tripo --url https://msapi.tripo3d.ai/mcp"
+    ],
+    "cursor_json": {"mcpServers": {"tripo": {"url": "https://msapi.tripo3d.ai/mcp"}}},
+    "skill_cli": "npx skills add Tripo-Developer/Tripo-Studio-MCP --skill tripo-studio-mcp"
+  }
+}
